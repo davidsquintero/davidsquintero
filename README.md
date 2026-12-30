@@ -1,16 +1,13 @@
-## Hi there 👋
+# David Quintero
 
-<!--
-**davidsquintero/davidsquintero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Security Operations | Incident Response | Threat Detection
 
-Here are some ideas to get you started:
+I hold a B.S. in Cybersecurity from the University of North Georgia and am currently pursuing my M.S. in Cybersecurity and Information Assurance at Western Governors University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I approach cybersecurity with an analytical mindset, strong attention to detail, and a commitment to continuous learning. I enjoy investigating complex problems, identifying patterns, and understanding how different technologies and security controls work together.
+
+This portfolio documents my hands-on experience through academic projects and independent labs. It highlights my investigative process, technical decisions, findings, and lessons learned.
+
+**Tampa, FL | Open to Relocation**
+
+ 
