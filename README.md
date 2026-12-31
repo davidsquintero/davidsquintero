@@ -43,4 +43,46 @@ This portfolio documents my hands-on experience through academic projects and in
 | **Scripting & Data Analysis** | Python, SQL, Bash, PowerShell |
 | **Security Concepts & Frameworks** | MITRE ATT&CK, Zero Trust, Risk Assessment, Defense in Depth |
 
+## Education
+
+<table>
+  <tr>
+    <td width="500" align="center" valign="top">
+      <strong>Western Governors University</strong>
+      <br><br>
+      Master of Science<br>
+      Cybersecurity and Information Assurance
+      <br><br>
+      <em>Expected December 2027</em>
+      <br><br>
+      <img src="education/wgu.svg"
+           width="48" height="48" alt="WGU">
+    </td>
+    <td width="500" align="center" valign="top">
+      <strong>University of North Georgia</strong>
+      <br><br>
+      Bachelor of Science<br>
+      Cybersecurity
+      <br><br>
+      <em>Graduated 2023 · Cum Laude</em>
+      <br><br>
+      <img src="education/ung.svg"
+           width="48" height="48" alt="UNG">
+    </td>
+  </tr>
+</table>
+
+## Connect With Me
+
+<p align="center">
+  I'm always open to connecting with cybersecurity professionals and exploring new opportunities.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/davidsquintero/">
+    <img src="education/linkedin-button-blue.png"
+         width="140" alt="Connect with me on LinkedIn">
+  </a>
+</p>
+
 
