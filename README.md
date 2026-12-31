@@ -18,3 +18,16 @@ This portfolio documents my hands-on experience through academic projects and in
 | **Elastic Stack SIEM Home Lab** | Deployed a SIEM environment, integrated Windows event logs, and configured custom detection rules and automated alerts. | Elastic Stack, VirtualBox, Windows 10 |
 | **Enterprise Network Security Architecture** | Designed a secure hybrid network architecture for a simulated corporate merger within a $50,000 budget. | Microsoft Azure, Entra ID, Sentinel, VLANs, NGFW |
 | **Ransomware Reverse Engineering** | Analyzed ransomware behavior through static and dynamic analysis and documented technical findings and recovery considerations. | Ghidra, Cutter, OllyDbg |
+
+## Certifications
+
+<p align="center">
+  <a href="https://www.credly.com/badges/a5b7b377-a34d-458f-84da-1c3edf3ec4a4/public_url"><img src="assets/certifications/cysa-plus.png" width="110" alt="CompTIA CySA+"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/b575dc40-57aa-4b33-a693-e7c46776df28/public_url"><img src="assets/certifications/security-plus.png" width="110" alt="CompTIA Security+"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/840100ad-ead8-49ba-9afa-febb69b153e7/public_url"><img src="assets/certifications/isc2-cc.png" width="110" alt="ISC2 CC"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/3d166536-36e2-421e-9d88-6b9e4fe03083/public_url"><img src="assets/certifications/csap.png" width="110" alt="CompTIA CSAP"></a>
+</p>
+
