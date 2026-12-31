@@ -31,3 +31,16 @@ This portfolio documents my hands-on experience through academic projects and in
   <a href="https://www.credly.com/badges/3d166536-36e2-421e-9d88-6b9e4fe03083/public_url"><img src="assets/certifications/csap.png" width="110" alt="CompTIA CSAP"></a>
 </p>
 
+## Technical Skills
+
+| Category | Skills & Technologies |
+| :--- | :--- |
+| **Security Operations** | SIEM Monitoring, Alert Triage, Incident Response, Log Analysis, Threat Detection |
+| **SIEM & Monitoring Tools** | Elastic Stack, Wazuh, Splunk |
+| **Network Security** | Wireshark, TCP/IP, DNS, Firewalls, VPNs, Network Segmentation |
+| **Endpoint & Malware Analysis** | Microsoft Defender, Ghidra, Cutter, OllyDbg |
+| **Systems & Identity** | Windows Server, Linux, Active Directory, Group Policy |
+| **Scripting & Data Analysis** | Python, SQL, Bash, PowerShell |
+| **Security Concepts & Frameworks** | MITRE ATT&CK, Zero Trust, Risk Assessment, Defense in Depth |
+
+
